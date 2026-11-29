@@ -37,76 +37,74 @@ body {
 
 .top-nav,
 .footer-nav {
+    background: linear-gradient(
+        135deg,
+        #b5e99a 0%,
+        #fcfcfa 35%,
+        #ffffff 60%,
+        #f6f8f2 85%,
+        #b5e99a 100%
+    );
 
-  background: linear-gradient(
-      135deg,
-      #b5e99a 0%,
-      #fcfcfa 35%,
-      #ffffff 60%,
-      #f6f8f2 85%,
-      #b5e99a 100%
-  );
+    border: 1px solid rgba(255,255,255,.75);
 
-  border: 1px solid rgba(255,255,255,.75);
+    border-radius: 18px;
 
-  border-radius: 16px;
+    padding: 18px 24px;
 
-  padding: 12px;
+    min-height: 90px;
 
-  display: flex;
+    display: flex;
 
-  gap: 12px;
+    gap: 16px;
 
-  align-items: center;
+    align-items: center;
 
-  box-shadow:
-      0 12px 35px rgba(0,0,0,.12);
+    box-shadow: 0 12px 35px rgba(0,0,0,.12);
 }
 
 .top-nav a,
 .footer-nav a {
+    color: var(--dark);
 
-  color: var(--dark);
+    text-decoration: none;
 
-  text-decoration: none;
+    font-weight: 700;
 
-  font-weight: 700;
+    letter-spacing: .04em;
 
-  letter-spacing: .04em;
+    text-transform: uppercase;
 
-  text-transform: uppercase;
+    font-size: .95rem;
 
-  font-size: .82rem;
+    padding: 16px 24px;
 
-  padding: 12px 18px;
+    border-radius: 12px;
 
-  border-radius: 12px;
+    background: rgba(255,255,255,.45);
 
-  background: rgba(255,255,255,.45);
-
-  transition: .3s;
+    transition: .3s;
 }
 
 .top-nav a:hover,
-
-
 .footer-nav a:hover {
-
     background: white;
 
     transform: translateY(-2px);
 
     box-shadow: 0 8px 20px rgba(0,0,0,.10);
-
 }
 
 .top-nav img {
-    width: 77px;
-    height: 51px;
+    width: 90px;
+
+    height: 60px;
+
+    object-fit: contain;
 }
 
 .nav-pill {
-  margin-left: auto;
+    margin-left: auto;
 }
 
 .hero {
@@ -161,18 +159,18 @@ h1 {
   gap: 18px;
 }
 
-.info-card{
-    position:relative;
-    min-height: 340px;
-    border-radius:28px;
-    overflow:hidden;
-    border:1px solid var(--line);
+.info-card {
+    position: relative;
+    min-height: 520px;
+    border-radius: 28px;
+    overflow: hidden;
+    border: 1px solid var(--line);
 
-    cursor:pointer;
+    cursor: pointer;
 
-    transition:.45s;
+    transition: .45s;
 
-    transform-style:preserve-3d;
+    transform-style: preserve-3d;
 }
 
 .info-card:hover{
@@ -206,13 +204,10 @@ h1 {
     transform:translateY(0);
 }
 
-.card-back{
-
-    opacity:0;
-
-    transform:translateY(60px);
-
-    justify-content:center;
+.card-back {
+    opacity: 0;
+    transform: translateY(60px);
+    justify-content: space-between;
 }
 
 .info-card:hover .card-front{
@@ -286,16 +281,14 @@ h1 {
 }
 
 .info-card p {
-    max-width: 100%;
     width: 100%;
-
-    font-size: 1.05rem;
-    line-height: 1.8;
-
-    margin-top: 18px;
-    margin-bottom: 0;
-
-    flex-grow: 1;
+    max-width: 100%;
+    font-size: clamp(0.85rem, 1.2vw, 1.1rem);
+    line-height: 1.7;
+    margin: 15px 0 0;
+    flex: 1;
+    display: flex;
+    align-items: center;
 }
 
 .icon{
@@ -1065,15 +1058,17 @@ font-size: 1rem;
 
 }
 .top-nav a:not(.logo) {
-    width: 100px;
-    height: 48px;
+    min-width: 125px;
+
+    height: 58px;
 
     display: flex;
+
     align-items: center;
+
     justify-content: center;
 
-    padding: 0;
-
+    padding: 0 18px;
 }
 
 /* =====================================================
@@ -4127,4 +4122,186 @@ font-size: 1rem;
 
 .quiz-intro-card form {
   margin-top: 30px;
+}
+
+/* =====================================================
+   HOMEPAGE CARDS - RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 760px) {
+
+    .info-card {
+        min-height: 620px;
+    }
+
+    .info-card p {
+        font-size: 0.95rem;
+        line-height: 1.55;
+    }
+
+    .card-front,
+    .card-back {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 430px) {
+
+    .info-card {
+        min-height: 680px;
+    }
+
+    .info-card p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .card-front,
+    .card-back {
+        padding: 22px;
+    }
+
+}
+
+/* RESPONSIVE CARD TEXT */
+
+/* Tablets */
+@media (max-width: 760px) {
+    .info-card {
+        min-height: 620px;
+    }
+
+    .card-front,
+    .card-back {
+        padding: 25px;
+    }
+
+    .info-card p {
+        font-size: clamp(0.9rem, 2vw, 1.05rem);
+        line-height: 1.65;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 430px) {
+    .info-card {
+        min-height: 680px;
+    }
+
+    .card-front,
+    .card-back {
+        padding: 22px;
+    }
+
+    .info-card p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+}
+
+/* =========================================
+   HAMBURGER NAVIGATION
+========================================= */
+
+/* LAPTOPS AND TABLETS */
+
+.nav-toggle {
+    display: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* PHONES */
+
+@media (max-width: 600px) {
+
+    .top-nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 10px;
+        padding: 10px 14px;
+        min-height: 65px;
+
+        overflow: visible;
+    }
+
+    /* Website logo */
+
+    .top-nav .logo {
+        flex-shrink: 0;
+    }
+
+    .top-nav img {
+        width: 45px;
+        height: 35px;
+        object-fit: contain;
+    }
+
+    /* Hamburger button */
+
+    .nav-toggle {
+        display: block;
+
+        background: #2E7D32;
+        color: white;
+
+        border: none;
+        border-radius: 8px;
+
+        padding: 6px 12px;
+        font-size: 1.6rem;
+
+        cursor: pointer;
+    }
+
+    /* Hidden navigation links */
+
+    .nav-links {
+        display: none;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        width: 100%;
+        gap: 8px;
+
+        padding-top: 10px;
+    }
+
+    /* Show links when menu is opened */
+
+    .nav-links.is-open {
+        display: flex;
+    }
+
+    /* Individual navigation links */
+
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        min-width: 0;
+        height: 42px;
+
+        padding: 0 12px;
+
+        font-size: .85rem;
+        box-sizing: border-box;
+    }
+
+    .nav-pill {
+        margin-left: 0;
+    }
+
 }
