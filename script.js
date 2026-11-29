@@ -830,3 +830,33 @@ if (startQuizBtn) {
   );
 
 }
+
+// =========================================
+// MOBILE HAMBURGER NAVIGATION
+// =========================================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuButton = document.querySelector(".nav-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    if (menuButton && navLinks) {
+
+        menuButton.addEventListener("click", function () {
+
+            const isOpen = navLinks.classList.toggle("is-open");
+
+            menuButton.setAttribute("aria-expanded", isOpen);
+
+            menuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuButton.textContent = isOpen ? "✕" : "☰";
+
+        });
+
+    }
+
+});
