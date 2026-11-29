@@ -16,30 +16,28 @@
   <main class="site-shell">
 
     <!-- NAVIGATION -->
+<nav class="top-nav" aria-label="Main navigation">
 
-    <nav class="top-nav" aria-label="Main navigation">
-
-      <a href="index.html">
+    <a class="logo" href="index.html">
         <img src="graphics/website_logo.png" alt="Pōtahi website logo">
-      </a>
+    </a>
 
-      <a href="index.html">
-        Home
-      </a>
+    <button class="nav-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation">
+        ☰
+    </button>
 
-      <a href="learning.html">
-        Learning
-      </a>
+    <div class="nav-links" id="primary-navigation">
+        <a href="index.html">Home</a>
+        <a href="learning.html">Learning</a>
+        <a href="Quiz.html">Quiz</a>
+        <a class="nav-pill" href="korero.html">Kōrero</a>
+    </div>
 
-      <a href="Quiz.html">
-        Quiz
-      </a>
-
-      <a class="nav-pill" href="korero.html">
-        Kōrero
-      </a>
-
-    </nav>
+</nav>
 
 
     <!-- HERO -->
@@ -193,6 +191,7 @@
 
   </main>
 
+  <script src="script.js"></script>
 
 </body>
 
